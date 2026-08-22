@@ -1,9 +1,23 @@
--- Update Karthik's department from 101 to 103
+CREATE DATABASE code3DB;
+USE code3DB;
+
+CREATE TABLE Student(
+    StudentID numeric(5) primary key,
+    StudentName varchar(20),
+    Gender varchar(30),
+    DepartmentID varchar(20)
+);
+
+INSERT INTO Student
+VALUES (1001, 'Arun', 'Male', 101),
+       (1002, 'Divya', 'Female', 102),
+       (1003, 'karthik', 'Male', 103);
+
 UPDATE Student
 SET DepartmentID = 103
-WHERE StudentName = 'Karthik'
-  AND DepartmentID = 101;
+WHERE StudentName = 'karthik';
 
--- Delete student whose StudentID is 1002
 DELETE FROM Student
 WHERE StudentID = 1002;
+
+SELECT *FROM Student;
